@@ -1,0 +1,12 @@
+{
+  "name": "usage-counter",
+  "owner": {
+    "name": "p10603797-ship-it"
+  },
+  "plugins": [
+    {
+      "name": "usage-counter",
+      "source": "./"
+    }
+  ]
+}

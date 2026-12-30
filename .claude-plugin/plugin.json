@@ -1,0 +1,6 @@
+{
+  "name": "usage-counter",
+  "version": "0.1.0",
+  "description": "Shows your session and lifetime tokens, with their estimated API cost, in every chat",
+  "types": "./types/index.d.ts"
+}
